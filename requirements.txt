@@ -1,0 +1,10 @@
+pyobjc-framework-Quartz>=10.3
+pyobjc-framework-ScreenCaptureKit>=10.3
+pyobjc-framework-ApplicationServices>=10.3
+Pillow>=10.0
+numpy>=1.26
+sounddevice>=0.4.6
+faster-whisper>=1.0
+openai>=1.40
+python-dotenv>=1.0
+prompt_toolkit>=3.0
